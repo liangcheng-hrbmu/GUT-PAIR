@@ -15,26 +15,27 @@ This project implements a **GCN-Transformer hybrid neural network** for predicti
 
 ## GCN-Transformer Hybrid
 
-Input Graph
-    │
-    ├── GCN Layers
-    │   ├── Node feature extraction
-    │   └── Local structure learning
-    │
-    ├── Transformer Encoder
-    │   ├── Multi-head self-attention
-    │   └── Global dependency modeling
-    │
-    └── Prediction Head
-        ├── Feature interaction
-        └── Association probability
+#### GCN Layers
+
+- Node feature extraction
+- Local structure learning
+
+#### Transformer Encoder
+
+- Multi-head self-attention
+- Global dependency modeling
+
+#### Prediction Head
+
+- Feature interaction
+- Association probability
 
 ## Key Components
 
-1. Graph Construction: Bipartite graphs connecting microbes and diseases
+- Graph Construction: Bipartite graphs connecting microbes and diseases
 
-2. GCN Layers: Capture local neighborhood information
+- GCN Layers: Capture local neighborhood information
 
-3. Transformer Encoder: Model global dependencies with self-attention
+- Transformer Encoder: Model global dependencies with self-attention
 
-4. Multi-head Attention: Enhanced feature interaction modeling
+- Multi-head Attention: Enhanced feature interaction modeling
